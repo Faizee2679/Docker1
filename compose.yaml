@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    ports:
+      - "5000:5000"
+  db:
+    image: postgres:17-bookworm
+
+    environment:
+      POSTGRES_PASSWORD: 1234
+      POSTGRES_USER: admin
+      POSTGRES_DB: database
+    
+    volumes:
+      - db_data:/var/lib/postgresql/data
+volumes:
+  db_data:

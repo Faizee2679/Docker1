@@ -1,0 +1,10 @@
+<head>
+</head>
+<body>
+    <h1>All notes</h1>
+    <ul>
+        {% for note in allNotes %}
+            <li>{{ note.title }}</li>
+        {% endfor %}
+    </ul>
+</body>
